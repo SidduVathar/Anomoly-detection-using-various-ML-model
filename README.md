@@ -26,4 +26,4 @@ This repository includes:
 
 
 📜 License
-This project is open source — feel free to use and adapt it!
+This project is open source — feel free to use and adapt it.
